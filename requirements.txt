@@ -1,0 +1,6 @@
+numpy>=2.0
+pandas>=2.2
+tensorflow>=2.16   # проверено на TensorFlow 2.21 + Keras 3.15 (CPU)
+keras>=3.0
+matplotlib>=3.9
+jupyter
